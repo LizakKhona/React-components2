@@ -1,0 +1,23 @@
+.item {
+    display: flex;
+    column-gap: 15px;
+}
+.item + .item {
+    margin-top: 20px;
+}
+.circle {
+    display: block;
+    width: 30px;
+    height: 30px;
+    background-color: blue;
+    border-radius: 50%;
+}
+
+.red {
+    composes: circle;
+    background-color: red;
+}
+.green {
+    composes: circle;
+    background-color: green;
+}
